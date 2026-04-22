@@ -1,0 +1,36 @@
+# ===========================
+# Kotlin / JVM
+# ===========================
+*.class
+*.jar
+*.war
+*.ear
+out/
+build/
+
+# ===========================
+# IntelliJ IDEA
+# ===========================
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# ===========================
+# Gradle (jika digunakan)
+# ===========================
+.gradle/
+local.properties
+gradle-wrapper.jar
+
+# ===========================
+# macOS
+# ===========================
+.DS_Store
+
+# ===========================
+# Windows
+# ===========================
+Thumbs.db
+desktop.ini
