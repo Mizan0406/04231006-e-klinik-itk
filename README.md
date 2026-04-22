@@ -143,9 +143,9 @@ Info Awal  ➜  Dr. Budi Santoso (Dokter Umum) | Sisa Kuota Hari Ini: 2
 
 | | |
 |---|---|
-| **Nama** | [Nama Lengkap Anda] |
-| **NIM** | [NIM Anda] |
-| **Kelas / Asisten** | [Nama Asisten Kelas] |
+| **Nama** | Almar'u Zaim Mizan |
+| **NIM** | 04231006 |
+| **Kelas / Asisten** | Irfan Noor |
 | **Mata Kuliah** | Pemrograman Berorientasi Objek (TE2514027) |
 | **Institusi** | Institut Teknologi Kalimantan |
 
